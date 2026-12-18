@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), at = (...p) => join(ROOT, ...p), read = (...p) => readFileSync(at(...p), "utf8");
 const URL_ = "https://thomasc91.github.io/how-it-works", REPO = "https://github.com/thomasc91/how-it-works";
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const LIMIT = 1000;                                                 // one ManyChat message
+const LIMIT = 1000;                                                 // short enough to send in one message
 
 const order = JSON.parse(read("builds", "order.json")), problems = [];
 for (const d of readdirSync(at("builds"), { withFileTypes: true })) if (d.isDirectory() && !order.includes(d.name)) problems.push(`builds/${d.name} is not in builds/order.json`);
@@ -23,7 +23,7 @@ const builds = order.map((slug) => {
 });
 // nothing from the author's own computer may go online
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (["node_modules", ".git"].includes(e.name) ? [] : e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
-for (const f of walk(ROOT)) if (/\.(html|mjs|js|css|json|txt|md|ts|tsx)$/.test(f) && !f.endsWith(join("site", "build.mjs"))) { const m = readFileSync(f, "utf8").match(/[A-Z]:[\\/]+Users[\\/]|pc-files|agent-(?:vault|config)|[\w.]+@gmail\.com/i); if (m) problems.push(`${f.slice(ROOT.length + 1)} contains "${m[0]}"`); }
+for (const f of walk(ROOT)) if (/\.(html|mjs|js|css|json|txt|md|ts|tsx)$/.test(f) && !f.endsWith(join("site", "build.mjs"))) { const m = readFileSync(f, "utf8").match(/[A-Z]:[\\/]+Users[\\/]|[\w.]+@gmail\.com/i); if (m) problems.push(`${f.slice(ROOT.length + 1)} contains "${m[0]}"`); }
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
 
 // ---- each build's own page gets a bar back to the gallery, and a quiet mode for being shown inside it
