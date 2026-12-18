@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how a steam locomotive works, as one HTML page in light mode.
+
+Fig 1: a small British 0-6-0 goods engine and its tender, on a length of track that rolls past on a base plate. Cut it open to show the fire, the water and tubes in the boiler, and the inside of a cylinder. Draw the full Walschaerts valve gear and move every rod the way the real one moves. Make steam orange, stronger with pressure, and water blue.
+
+Let me drag left and right to move the reverser, and tap to open or shut the regulator. Puff steam from the chimney four times for every turn of the wheels. Show the direction, speed and pulling force in a live readout, worked out from a model of the steam cycle.
+
+Fig 2: the cylinder and slide valve from the same engine, magnified, with steam going in at one end and out at the other.
+
+Write a short caption for each figure, and check that no part passes through another.

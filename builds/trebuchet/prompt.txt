@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how a trebuchet works, as one HTML page in light mode.
+
+Fig 1: a counterweight trebuchet on a base plate. A long beam turns on an axle between two timber A-frames. The short end holds a box of stones and the long end holds a sling with a round stone in it. Drive it with a real physics simulation. When I click, the box falls, the beam swings up, the sling whips round and slips off the release finger, and the stone flies out of frame. Then a winch pulls the beam back down. Leave a dotted trail, and mark the landing spot on a ruler along the front.
+
+Add sliders for the counterweight (3 to 6 tonnes) and the release finger (15 to 60°), a slow motion switch, and a live readout of the stone's speed and distance.
+
+Fig 2: the same machine being built from the ground up in eight stages, with a slider to move through them.
+
+Play the throw at real speed. Take every number from the simulation, and check that no part passes through another.

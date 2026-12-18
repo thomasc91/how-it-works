@@ -1,0 +1,9 @@
+Use the anatomy skill to show why a Viking ship couldn't sail towards the wind as well as a modern yacht, as one HTML page in light mode.
+
+Put a 12 metre yacht and a 17 metre Viking longship in two glass-sided tanks, side by side and at the same scale, with one row of fans blowing the same wind over both. Make the water look like the skill's ripple tank example. Base the longship on Skuldelev 5, with a striped square sail, shields and a dragon head. Give each ship its own force model, and match the longship's to sea trials of replica ships.
+
+Add buttons for upwind, both at 45° to the wind, across the wind, downwind and straight into the wind, and a wind slider from 6 to 20 knots. Let me click the water to steer both.
+
+Draw both tracks on one map from the same starting point. Add a table comparing speed, angle to the wind, sideways slip and distance gained upwind.
+
+Say where the numbers come from, and which parts are simplified.

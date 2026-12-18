@@ -1,0 +1,9 @@
+{
+  "name": "how-it-works",
+  "private": true,
+  "type": "module",
+  "description": "Working models you can play with, built by asking Claude how things work.",
+  "license": "MIT",
+  "scripts": { "build": "node site/build.mjs" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

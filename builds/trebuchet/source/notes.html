@@ -1,0 +1,29 @@
+<section class="tr-panel" aria-label="Controls">
+<div class="tr-slider"><label for="tr-pin">Release finger <output id="tr-pin-out" for="tr-pin">37°</output></label><input id="tr-pin" type="range" min="15" max="60" step="1" value="37"><p>Bending it further forward holds the sling on for longer.</p></div>
+<div class="tr-slider"><label for="tr-mass">Counterweight <output id="tr-mass-out" for="tr-mass">5.0 t</output></label><input id="tr-mass" type="range" min="3" max="6" step="0.1" value="5"><p>The level of stones in the box follows it.</p></div>
+<div class="tr-go"><button id="tr-fire" type="button">Fire</button><label class="tr-check"><input id="tr-slow" type="checkbox"> Slow motion</label></div>
+</section>
+<ol class="tr-steps">
+<li data-step="cocked"><button type="button"><b>1 Cocked</b><span>The winch has pulled the long arm down, which lifts the box of stones. A hook holds the beam there.</span></button></li>
+<li data-step="drop"><button type="button"><b>2 Drop</b><span>The hook lets go and the box falls. The long arm is four times the length of the short one, so its tip moves four times as fast as the box end.</span></button></li>
+<li data-step="whip"><button type="button"><b>3 Whip</b><span>The stone slides back along the trough, lifts off and swings wide. The sling turns faster than the beam and catches up with it.</span></button></li>
+<li data-step="release"><button type="button"><b>4 Release</b><span>One cord ends in a loose ring on the iron finger. When the sling swings round far enough, the ring slides off, the pouch opens and the stone flies.</span></button></li>
+</ol>
+<section class="tr-result" aria-label="The throw in numbers">
+<h2>The throw in numbers: <span id="tr-which"></span></h2>
+<dl>
+<div><dt>Box fell, by release</dt><dd data-out="fall"></dd></div>
+<div><dt>Energy it gave up</dt><dd data-out="given"></dd></div>
+<div><dt>Energy in the stone</dt><dd data-out="got"></dd></div>
+<div><dt>Stone left at</dt><dd data-out="speed"></dd></div>
+<div><dt>Direction</dt><dd data-out="angle"></dd></div>
+<div><dt>Landed</dt><dd data-out="range"></dd></div>
+</dl>
+</section>
+<!--assembly-->
+<section class="tr-text">
+<h2>What to try</h2>
+<p>Set the finger near 18° and the ring slips early, so the stone goes steeply up and lands short. Set it to 60° and the ring hangs on too long, so the stone leaves low and fast and also lands short. The best throws leave at about 35 to 40°, a little under the textbook 45° because waiting longer also adds speed.</p>
+<p>The box hangs on a hinge so that it can drop almost straight down. On a good throw it has almost stopped by the time the stone leaves, so most of its energy has gone into the stone. Most of the rest has gone into lifting and turning the beam.</p>
+<p class="tr-fine">The motion is a simulation of a full-size machine, shown at real speed until the stone leaves and up to three times faster after that. Slow motion shows the throw at about a quarter of real speed. The long arm is 6.2 m, the short arm 1.55 m, the sling 4.6 m and the axle 5.8 m up. It includes air drag on the stone, a 520 kg beam and bearing friction, and it assumes the ring slides off once the sling makes an angle of 70° with the finger. The dots are 1/20 s apart, so wide gaps mean high speed.</p>
+</section>

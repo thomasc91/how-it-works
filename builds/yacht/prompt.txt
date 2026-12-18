@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how a sailing boat can sail towards the wind, as one HTML page in light mode.
+
+Show a modern 12 metre yacht in a glass-sided tank, with a row of fans blowing the wind. Make the water look like the water in the skill's ripple tank example, with light patterns, ripples and a real wake. Work out the speed, lean and sideways slip from a force model of the sails and keel.
+
+Draw three arrows in black, white and grey: the pull of the sails, the push of the keel, and what's left over moving the boat forwards. Show the wind as thin streaks that bend round the sails.
+
+Add buttons for upwind, across the wind, downwind and straight into the wind. Add a wind slider from 6 to 20 knots, and switches for the keel and the arrows. Let me click the water to steer. Make the boat zigzag upwind by itself, and draw its track on a small map.
+
+Explain what's happening in two or three plain sentences that change with the sailing.

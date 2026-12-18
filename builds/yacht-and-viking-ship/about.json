@@ -1,0 +1,14 @@
+{
+  "name": "Yacht and Viking ship",
+  "line": "The same wind blows over a modern yacht and a Viking longship, and only one of them gets far upwind.",
+  "play": "Press Both at 45° and watch the Viking ship slow almost to a stop.",
+  "date": "2026-12-18",
+  "hide": [
+    ".sb-note",
+    "[data-theme-button]"
+  ],
+  "height": [
+    1335,
+    1433
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Record player",
+  "line": "A needle follows a groove whose walls are shaped like the sound.",
+  "play": "Tick Sound and press Play, then scroll down to see every part fall into place.",
+  "date": "2026-12-18",
+  "hide": [
+    ".pg-head",
+    ".pg-steps",
+    ".pg-result",
+    ".pg-text",
+    ".pg-part:has(#gr-none, [name=gr-chan])"
+  ],
+  "height": [
+    1710,
+    1245
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Steam locomotive",
+  "line": "Steam pushes a piston back and forth, and a set of rods turns that push into rolling wheels.",
+  "play": "Drag left and right to move the reverser, and tap to open the regulator.",
+  "date": "2026-12-17",
+  "hide": [
+    ".iso-legend"
+  ],
+  "height": [
+    1140,
+    688
+  ]
+}

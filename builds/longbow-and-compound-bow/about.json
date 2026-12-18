@@ -1,0 +1,14 @@
+{
+  "name": "Longbow and compound bow",
+  "line": "The cams on a compound bow take most of the weight at full draw, and its light arrow flies further for less effort.",
+  "play": "Press Draw and fire both, then give both bows the same arrow.",
+  "date": "2026-12-18",
+  "hide": [
+    ".sb-note",
+    "[data-theme-button]"
+  ],
+  "height": [
+    1574,
+    1571
+  ]
+}

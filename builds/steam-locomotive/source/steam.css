@@ -1,0 +1,34 @@
+.sl-stage{position:relative;touch-action:pan-y;outline:none;cursor:ew-resize}
+.sl-stage:focus-visible{outline:1px solid var(--anatomy-muted);outline-offset:6px}
+.sl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sl-stone{fill:var(--anatomy-mid);opacity:.35}
+.sl-ballast-top{stroke:none}
+.sl-void{fill:var(--sl-void);stroke:none}
+.sl-glass{fill:var(--sl-glass);stroke:none}
+.sl-coal{fill:var(--sl-coal);stroke:none}
+.sl-pin{fill:var(--anatomy-mid)}
+.sl-knob{fill:var(--anatomy-top);stroke:var(--anatomy-hi);stroke-width:.6}
+.iso{--sl-void:#050505;--sl-glass:#1d2124;--sl-coal:#0c0c0c}
+.iso[data-theme="light"]{--sl-void:#3a3a3e;--sl-glass:#e6ebee;--sl-coal:#a2a2a6}
+.sl-cut{fill:var(--sl-cut);stroke:none}
+.sl-bore{fill:var(--sl-bore);stroke:none}
+.sl-steam{fill:var(--sl-steam);fill-opacity:0;stroke:none}
+.sl-move{fill:var(--anatomy-top);stroke:none}
+.sl-move[data-lit]{fill:var(--anatomy-lit-top)}
+.iso{--sl-cut:#262422;--sl-bore:#0c0c0d;--sl-steam:#ff9a4a}
+.iso[data-theme="light"]{--sl-cut:#dedbd5;--sl-bore:#c3c7cb;--sl-steam:#ef7d2c}
+.sl-water{fill:var(--sl-water);fill-opacity:.55;stroke:none}
+.sl-water-top{fill:var(--sl-water);fill-opacity:.28;stroke:none}
+.sl-gas{fill:var(--sl-gas);fill-opacity:.35;stroke:none}
+.sl-fbwall{fill:var(--sl-fb);stroke:none}
+.sl-fbwall[data-floor]{fill:var(--sl-fb-floor)}
+.sl-bed{fill:var(--sl-ember);stroke:none}
+.sl-flame{fill:url(#sl-flamegrad);stroke:none;mix-blend-mode:normal}
+.sl-glow{fill:var(--sl-ember);stroke:none;mix-blend-mode:multiply}
+.iso{--sl-water:#3d7aa6;--sl-gas:#c85a1e;--sl-fb:#1a1613;--sl-fb-floor:#231c17;--sl-ember:#ff6a1a}
+.iso[data-theme="light"]{--sl-water:#8fb8d6;--sl-gas:#e08a4c;--sl-fb:#6b5a50;--sl-fb-floor:#7d685a;--sl-ember:#f2661c}
+.iso[data-theme="light"] .sl-cavity .iso-line[data-tone="lo"]{stroke:#4d413a}
+.sl-stage>svg,.sl-stage>canvas{display:block;width:100%;height:auto}
+.sl-stage>.sl-gl{position:absolute;inset:0;height:100%!important;pointer-events:none}
+.sl-zoom{overflow:hidden!important}
+.sl-zoomstage{position:relative}

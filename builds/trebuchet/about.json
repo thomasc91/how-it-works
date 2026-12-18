@@ -1,0 +1,17 @@
+{
+  "name": "Trebuchet",
+  "line": "A falling box of stones swings a long beam, and a sling whips the stone away at about 180 km/h.",
+  "play": "Press Fire, then change the counterweight and the release finger to see how far you can throw.",
+  "date": "2026-12-18",
+  "hide": [
+    ".tr-head",
+    ".tr-panel ~ .tr-steps",
+    ".tr-result",
+    ".tr-text",
+    ".as-steps"
+  ],
+  "height": [
+    1994,
+    1292
+  ]
+}

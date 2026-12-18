@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works: models you can play with</title>
+<meta name="description" content="Working models you can play with, built by asking Claude how things work. Every one comes with the prompt to make it yourself.">
+<meta property="og:title" content="How it works">
+<meta property="og:description" content="Working models you can play with, each with the prompt to make it yourself.">
+<meta property="og:image" content="{{url}}/og.jpg">
+<meta property="og:url" content="{{url}}/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4 28 10.500 16 17 4 10.500Z' fill='%23fff' stroke='%2318181a' stroke-width='1.800' stroke-linejoin='round'/%3E%3Cpath d='M4 10.500V21L16 28V17ZM28 10.500V21L16 28V17Z' fill='%23dcdcd9' stroke='%2318181a' stroke-width='1.800' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>{{css}}</style>
+</head>
+<body>
+<header class="top"><a class="home" href="#top">How it works</a><nav aria-label="Builds">{{nav}}</nav><a class="own" href="#make-your-own">Make your own</a></header>
+<main id="top">
+<div class="intro"><h1>Working models you can play with</h1><p>I asked Claude how things work, and it built them. Every model here comes with the prompt, so you can make it yourself or change it into something else.</p></div>
+{{builds}}
+<section class="make" id="make-your-own">
+<h2>Make your own</h2>
+<ol class="steps">
+<li><h3>Get Claude Code</h3><p>I made all of these in <a href="https://claude.com/claude-code">Claude Code</a>, which runs in the Claude desktop app or a terminal.</p></li>
+<li><h3>Add the Anatomy skill</h3><p>It's free, and made by <a href="https://github.com/wheresryan22/anatomy">Ryan</a>. Paste this into Claude Code:</p><div class="copybox"><code id="install">Install the skill at https://github.com/wheresryan22/anatomy for me, so I can use it in every project.</code><button type="button" data-copy="install">Copy</button></div></li>
+<li><h3>Paste a prompt</h3><p>Use one from this page, or fill in the gaps below. Mine took between ten minutes and an hour to build.</p></li>
+<li><h3>Keep asking for changes</h3><p>Nothing comes out exactly the same twice. I asked for things like a faster throw, plainer arrows and a second drawing of the parts going together.</p></li>
+</ol>
+<div class="sheet"><pre id="template">{{template}}</pre><button class="main" type="button" data-copy="template">Copy the prompt</button></div>
+</section>
+</main>
+<footer><p>Made by Thomas Colin with Claude Code and the <a href="https://github.com/wheresryan22/anatomy">Anatomy</a> skill. All the code is <a href="{{repo}}">on GitHub</a> under the MIT licence.</p></footer>
+<dialog id="prompt" aria-labelledby="prompt-name">
+<form method="dialog"><h2 id="prompt-name"></h2><button aria-label="Close">Close</button></form>
+<pre id="prompt-text" tabindex="0"></pre>
+<div class="act"><button class="main" type="button" data-copy="prompt-text">Copy the prompt</button><p>Paste it into Claude Code with the Anatomy skill added. <a href="#make-your-own" data-close>How to add it</a></p></div>
+</dialog>
+<script>const BUILDS = {{data}};
+{{js}}</script>
+</body>
+</html>

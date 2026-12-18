@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how [a thing you're curious about] works, as one HTML page in light mode.
+
+Fig 1: the real object, drawn in detail and cut open wherever the interesting part is hidden. When I click, it should do its job at real speed. Drive every movement and every number from a model of how it really works.
+
+Add [two controls that change the result], and a live readout of [the numbers that matter].
+
+Fig 2: [a close-up of the cleverest part], or the whole thing being put together piece by piece.
+
+Explain it in short, plain sentences. Check that no part passes through another, and say which parts are simplified.

@@ -1,0 +1,47 @@
+<header class="pg-head">
+<h1>How a record player works</h1>
+<p>A motor turns the record at a steady speed, and a needle follows a groove whose walls are shaped like the sound.</p>
+</header>
+<!--fig1-->
+<section class="pg-panel" aria-label="Controls">
+<div class="pg-slider"><label for="rp-time">Needle position <output id="rp-time-out" for="rp-time">0:00 of 22:00</output></label><input id="rp-time" type="range" min="0" max="21.95" step="0.05" value="0"><p>The arm lifts, swings and lowers to the new place.</p></div>
+<fieldset class="pg-pick"><legend>Speed</legend><label><input type="radio" name="rp-speed" value="33" checked><span>33⅓</span></label><label><input type="radio" name="rp-speed" value="45"><span>45</span></label></fieldset>
+<div class="pg-go"><button id="rp-play" type="button">Play</button><label class="pg-check"><input id="rp-sound" type="checkbox"> Sound</label></div>
+</section>
+<ol class="pg-steps">
+<li data-step="spin"><b>1 Spin</b><span>A motor turning at 500 rpm drives the platter through a rubber belt. Its pulley is 15 times narrower than the platter, so the record turns at 33⅓ rpm.</span></li>
+<li data-step="cue"><b>2 Cue</b><span>The arm lifts, swings over and lowers. A counterweight balances it, so the needle presses on the record with only about 2 grams.</span></li>
+<li data-step="read"><b>3 Read</b><span>The groove is one long spiral, about 733 turns on this side. It carries the arm slowly inward while its walls shake the needle.</span></li>
+<li data-step="signal"><b>4 Signal</b><span>The needle's far end is a tiny magnet. It moves between two coils and makes a small voltage in each, which an amplifier makes loud enough for speakers.</span></li>
+</ol>
+<section class="pg-part">
+<h2>What the needle feels</h2>
+<p>This is a slice of the same record, magnified and slowed down 1,000 times.</p>
+<!--fig2-->
+<div class="pg-panel pg-panel2"><fieldset class="pg-pick"><legend>Play</legend><label><input type="radio" name="gr-chan" value="both" checked><span>Both</span></label><label><input type="radio" name="gr-chan" value="left"><span>Left only</span></label><label><input type="radio" name="gr-chan" value="right"><span>Right only</span></label></fieldset><p>Stereo fits in one groove because each wall carries its own channel. The wall nearer the middle of the record holds the left, and the outer wall holds the right.</p></div>
+</section>
+<section class="pg-result">
+<h2>At this point on the record</h2>
+<dl>
+<div><dt>Distance from the middle</dt><dd id="rp-radius"></dd></div>
+<div><dt>Groove passing the needle</dt><dd id="rp-groove"></dd></div>
+<div><dt>Length of one wave</dt><dd id="rp-wave"></dd></div>
+<div><dt>A 1,000 Hz note plays at</dt><dd id="rp-hz"></dd></div>
+</dl>
+</section>
+<section class="pg-part">
+<h2>How it goes together</h2>
+<p>Every part drops onto the one below it. Set how many seconds the whole build takes.</p>
+<!--fig3-->
+<div class="pg-panel"><button id="dr-play" class="pg-button" type="button">Build</button>
+<div class="pg-slider"><label for="dr-secs">Build time <output id="dr-secs-out" for="dr-secs">4.0 s</output></label><input id="dr-secs" type="range" min="1" max="15" step="0.5" value="4"></div>
+<div class="pg-slider"><label for="dr-time">Position <output id="dr-time-out" for="dr-time">0.0 s</output></label><input id="dr-time" type="range" min="0" max="1" step="0.001" value="1"></div></div>
+<ol class="pg-steps pg-five"><!--stages--></ol>
+</section>
+<section class="pg-text">
+<h2>What to try</h2>
+<p>Move the needle toward the middle and watch the close-up. The record still turns at the same speed, but each turn is shorter, so less groove passes the needle every second and the waves are squeezed closer together. That makes fine detail harder to read, which is why the last song on a side can sound a little duller than the first.</p>
+<p>Switch to 45 with the sound on. The same groove goes past 35% faster, so the music speeds up and every note rises by about five semitones.</p>
+<p class="pg-fine">The turntable is drawn to scale: a 30 cm record, a 237 mm arm and a 22-minute side with evenly spaced grooves. The motor speed is for 50 Hz mains power. In the close-up, the groove, its wave and the needle's 15 micrometre tip are to scale for a loud 1,000 Hz tone. The rod, magnet and coils are drawn much smaller than they really are so they fit. The music is a short loop made for this page and isn't the tone in the close-up.</p>
+</section>
+<span class="pg-sr" role="status" aria-live="polite" data-status></span>

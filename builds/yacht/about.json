@@ -1,0 +1,14 @@
+{
+  "name": "Yacht sailing upwind",
+  "line": "The sails pull a boat mostly sideways, and the keel turns that into forward motion.",
+  "play": "Turn the wind up to 20 knots, then switch the keel off and watch the boat slide.",
+  "date": "2026-12-18",
+  "hide": [
+    ".sb-note",
+    "[data-theme-button]"
+  ],
+  "height": [
+    1191,
+    1353
+  ]
+}

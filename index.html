@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works: models you can play with</title>
+<meta name="description" content="Working models you can play with, built by asking Claude how things work. Every one comes with the prompt to make it yourself.">
+<meta property="og:title" content="How it works">
+<meta property="og:description" content="Working models you can play with, each with the prompt to make it yourself.">
+<meta property="og:image" content="https://thomasc91.github.io/how-it-works/og.jpg">
+<meta property="og:url" content="https://thomasc91.github.io/how-it-works/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4 28 10.500 16 17 4 10.500Z' fill='%23fff' stroke='%2318181a' stroke-width='1.800' stroke-linejoin='round'/%3E%3Cpath d='M4 10.500V21L16 28V17ZM28 10.500V21L16 28V17Z' fill='%23dcdcd9' stroke='%2318181a' stroke-width='1.800' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>:root{--ground:#f2f2ef;--card:#fbfbfa;--ink:#18181a;--text:#4f4f53;--line:#d3d3cf;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:56px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--ground);color:var(--text);font:17px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-color:#9a9a98}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h1,h2,h3{color:var(--ink);font-weight:600;margin:0;text-wrap:balance}
+p{margin:0}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:0 24px;height:56px;background:var(--ground);border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
+.top a{text-decoration:none;padding:16px 0}
+.home{font-weight:600}
+.top nav{flex:1;min-width:0;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{color:var(--text)}.top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
+.top nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:0 24px}
+.intro{padding:56px 0 48px;max-width:760px}
+.intro h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.02em;margin-bottom:18px}
+.intro p{font-size:19px}
+.build{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px;padding:40px 0 72px;border-top:1px solid var(--line)}
+.stick{position:sticky;top:96px;display:grid;gap:14px;justify-items:start}
+.build h2,.make>h2{font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.main{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;background:var(--ink);color:var(--card);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.main:hover{background:#39393d}
+.stick .main{margin-top:8px}
+.links{display:flex;gap:22px;font-size:15px}
+iframe{display:block;width:100%;height:var(--wide);border:0;background:var(--ground)}
+.make{border-top:1px solid var(--line);padding:56px 0 88px}
+.steps{list-style:none;counter-reset:n;margin:32px 0 48px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:36px 48px}
+.steps li{counter-increment:n;position:relative;padding-left:44px;min-width:0}
+.steps li::before{content:counter(n);position:absolute;left:0;top:-3px;font-size:26px;line-height:1.2;color:var(--ink)}
+.steps h3{font-size:19px;margin-bottom:6px}
+.copybox{display:flex;gap:12px;align-items:center;margin-top:12px;padding:10px 10px 10px 14px;background:var(--card);border:1px solid var(--line)}
+.copybox code{flex:1;min-width:0;color:var(--ink);font:15px/1.5 inherit;font-family:inherit;overflow-wrap:anywhere}
+.copybox button,dialog form button{flex:none;min-height:44px;padding:0 14px;border:1px solid #9a9a98;background:none;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.copybox button:hover,dialog form button:hover{border-color:var(--ink)}
+pre{margin:0;color:var(--ink);font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+.sheet{max-width:760px;background:var(--card);border:1px solid var(--line);padding:28px;display:grid;gap:24px;justify-items:start}
+footer{border-top:1px solid var(--line);padding:28px 24px 56px;font-size:15px}
+footer p{max-width:1192px;margin:0 auto}
+dialog{width:min(720px,100vw - 24px);max-height:min(860px,100dvh - 24px);padding:0;border:1px solid var(--ink);background:var(--card);color:var(--text);overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog::backdrop{background:rgb(24 24 26/.45)}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 16px 16px 28px;border-bottom:1px solid var(--line)}
+dialog h2{font-size:21px}
+dialog pre{padding:24px 28px;overflow:auto}
+dialog pre:focus-visible{outline-offset:-3px}
+.act{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:16px 28px;border-top:1px solid var(--line);font-size:15px}
+.act p{flex:1 1 240px}
+@media (max-width:900px){
+.top{padding:0 16px;gap:18px}.home{display:none}
+main{padding:0 16px}
+.intro{padding:40px 0 44px}
+.build{grid-template-columns:minmax(0,1fr);gap:24px;padding:36px 0 56px}
+.stick{position:static}
+iframe{height:var(--narrow);width:calc(100% + 16px);margin:0 -8px}
+.steps{grid-template-columns:1fr;gap:28px}
+.sheet{padding:20px}
+dialog form{padding-left:20px}dialog pre{padding:20px}.act{padding:14px 20px}
+}
+</style>
+</head>
+<body>
+<header class="top"><a class="home" href="#top">How it works</a><nav aria-label="Builds"><a href="#yacht">Yacht sailing upwind</a><a href="#trebuchet">Trebuchet</a><a href="#record-player">Record player</a><a href="#steam-locomotive">Steam locomotive</a><a href="#yacht-and-viking-ship">Yacht and Viking ship</a><a href="#longbow-and-compound-bow">Longbow and compound bow</a></nav><a class="own" href="#make-your-own">Make your own</a></header>
+<main id="top">
+<div class="intro"><h1>Working models you can play with</h1><p>I asked Claude how things work, and it built them. Every model here comes with the prompt, so you can make it yourself or change it into something else.</p></div>
+<section class="build" id="yacht">
+<div class="words"><div class="stick">
+<h2>Yacht sailing upwind</h2>
+<p>The sails pull a boat mostly sideways, and the keel turns that into forward motion.</p>
+<p>Turn the wind up to 20 knots, then switch the keel off and watch the boat slide.</p>
+<a class="main" href="builds/yacht/prompt.txt" data-prompt="yacht">Open the prompt</a>
+<p class="links"><a href="builds/yacht/">Full page</a><a href="https://github.com/thomasc91/how-it-works/tree/main/builds/yacht/source">Source code</a></p>
+</div></div>
+<iframe src="builds/yacht/?embed" title="Yacht sailing upwind" loading="lazy" style="--wide:1191px;--narrow:1353px"></iframe>
+</section>
+<section class="build" id="trebuchet">
+<div class="words"><div class="stick">
+<h2>Trebuchet</h2>
+<p>A falling box of stones swings a long beam, and a sling whips the stone away at about 180 km/h.</p>
+<p>Press Fire, then change the counterweight and the release finger to see how far you can throw.</p>
+<a class="main" href="builds/trebuchet/prompt.txt" data-prompt="trebuchet">Open the prompt</a>
+<p class="links"><a href="builds/trebuchet/">Full page</a><a href="https://github.com/thomasc91/how-it-works/tree/main/builds/trebuchet/source">Source code</a></p>
+</div></div>
+<iframe src="builds/trebuchet/?embed" title="Trebuchet" loading="lazy" style="--wide:1994px;--narrow:1292px"></iframe>
+</section>
+<section class="build" id="record-player">
+<div class="words"><div class="stick">
+<h2>Record player</h2>
+<p>A needle follows a groove whose walls are shaped like the sound.</p>
+<p>Tick Sound and press Play, then scroll down to see every part fall into place.</p>
+<a class="main" href="builds/record-player/prompt.txt" data-prompt="record-player">Open the prompt</a>
+<p class="links"><a href="builds/record-player/">Full page</a><a href="https://github.com/thomasc91/how-it-works/tree/main/builds/record-player/source">Source code</a></p>
+</div></div>
+<iframe src="builds/record-player/?embed" title="Record player" loading="lazy" style="--wide:1710px;--narrow:1245px"></iframe>
+</section>
+<section class="build" id="steam-locomotive">
+<div class="words"><div class="stick">
+<h2>Steam locomotive</h2>
+<p>Steam pushes a piston back and forth, and a set of rods turns that push into rolling wheels.</p>
+<p>Drag left and right to move the reverser, and tap to open the regulator.</p>
+<a class="main" href="builds/steam-locomotive/prompt.txt" data-prompt="steam-locomotive">Open the prompt</a>
+<p class="links"><a href="builds/steam-locomotive/">Full page</a><a href="https://github.com/thomasc91/how-it-works/tree/main/builds/steam-locomotive/source">Source code</a></p>
+</div></div>
+<iframe src="builds/steam-locomotive/?embed" title="Steam locomotive" loading="lazy" style="--wide:1140px;--narrow:688px"></iframe>
+</section>
+<section class="build" id="yacht-and-viking-ship">
+<div class="words"><div class="stick">
+<h2>Yacht and Viking ship</h2>
+<p>The same wind blows over a modern yacht and a Viking longship, and only one of them gets far upwind.</p>
+<p>Press Both at 45° and watch the Viking ship slow almost to a stop.</p>
+<a class="main" href="builds/yacht-and-viking-ship/prompt.txt" data-prompt="yacht-and-viking-ship">Open the prompt</a>
+<p class="links"><a href="builds/yacht-and-viking-ship/">Full page</a><a href="https://github.com/thomasc91/how-it-works/tree/main/builds/yacht-and-viking-ship/source">Source code</a></p>
+</div></div>
+<iframe src="builds/yacht-and-viking-ship/?embed" title="Yacht and Viking ship" loading="lazy" style="--wide:1335px;--narrow:1433px"></iframe>
+</section>
+<section class="build" id="longbow-and-compound-bow">
+<div class="words"><div class="stick">
+<h2>Longbow and compound bow</h2>
+<p>The cams on a compound bow take most of the weight at full draw, and its light arrow flies further for less effort.</p>
+<p>Press Draw and fire both, then give both bows the same arrow.</p>
+<a class="main" href="builds/longbow-and-compound-bow/prompt.txt" data-prompt="longbow-and-compound-bow">Open the prompt</a>
+<p class="links"><a href="builds/longbow-and-compound-bow/">Full page</a><a href="https://github.com/thomasc91/how-it-works/tree/main/builds/longbow-and-compound-bow/source">Source code</a></p>
+</div></div>
+<iframe src="builds/longbow-and-compound-bow/?embed" title="Longbow and compound bow" loading="lazy" style="--wide:1574px;--narrow:1571px"></iframe>
+</section>
+<section class="make" id="make-your-own">
+<h2>Make your own</h2>
+<ol class="steps">
+<li><h3>Get Claude Code</h3><p>I made all of these in <a href="https://claude.com/claude-code">Claude Code</a>, which runs in the Claude desktop app or a terminal.</p></li>
+<li><h3>Add the Anatomy skill</h3><p>It's free, and made by <a href="https://github.com/wheresryan22/anatomy">Ryan</a>. Paste this into Claude Code:</p><div class="copybox"><code id="install">Install the skill at https://github.com/wheresryan22/anatomy for me, so I can use it in every project.</code><button type="button" data-copy="install">Copy</button></div></li>
+<li><h3>Paste a prompt</h3><p>Use one from this page, or fill in the gaps below. Mine took between ten minutes and an hour to build.</p></li>
+<li><h3>Keep asking for changes</h3><p>Nothing comes out exactly the same twice. I asked for things like a faster throw, plainer arrows and a second drawing of the parts going together.</p></li>
+</ol>
+<div class="sheet"><pre id="template">Use the anatomy skill to explain how [a thing you're curious about] works, as one HTML page in light mode.
+
+Fig 1: the real object, drawn in detail and cut open wherever the interesting part is hidden. When I click, it should do its job at real speed. Drive every movement and every number from a model of how it really works.
+
+Add [two controls that change the result], and a live readout of [the numbers that matter].
+
+Fig 2: [a close-up of the cleverest part], or the whole thing being put together piece by piece.
+
+Explain it in short, plain sentences. Check that no part passes through another, and say which parts are simplified.</pre><button class="main" type="button" data-copy="template">Copy the prompt</button></div>
+</section>
+</main>
+<footer><p>Made by Thomas Colin with Claude Code and the <a href="https://github.com/wheresryan22/anatomy">Anatomy</a> skill. All the code is <a href="https://github.com/thomasc91/how-it-works">on GitHub</a> under the MIT licence.</p></footer>
+<dialog id="prompt" aria-labelledby="prompt-name">
+<form method="dialog"><h2 id="prompt-name"></h2><button aria-label="Close">Close</button></form>
+<pre id="prompt-text" tabindex="0"></pre>
+<div class="act"><button class="main" type="button" data-copy="prompt-text">Copy the prompt</button><p>Paste it into Claude Code with the Anatomy skill added. <a href="#make-your-own" data-close>How to add it</a></p></div>
+</dialog>
+<script>const BUILDS = {"yacht":{"name":"Yacht sailing upwind","prompt":"Use the anatomy skill to explain how a sailing boat can sail towards the wind, as one HTML page in light mode.\n\nShow a modern 12 metre yacht in a glass-sided tank, with a row of fans blowing the wind. Make the water look like the water in the skill's ripple tank example, with light patterns, ripples and a real wake. Work out the speed, lean and sideways slip from a force model of the sails and keel.\n\nDraw three arrows in black, white and grey: the pull of the sails, the push of the keel, and what's left over moving the boat forwards. Show the wind as thin streaks that bend round the sails.\n\nAdd buttons for upwind, across the wind, downwind and straight into the wind. Add a wind slider from 6 to 20 knots, and switches for the keel and the arrows. Let me click the water to steer. Make the boat zigzag upwind by itself, and draw its track on a small map.\n\nExplain what's happening in two or three plain sentences that change with the sailing."},"trebuchet":{"name":"Trebuchet","prompt":"Use the anatomy skill to explain how a trebuchet works, as one HTML page in light mode.\n\nFig 1: a counterweight trebuchet on a base plate. A long beam turns on an axle between two timber A-frames. The short end holds a box of stones and the long end holds a sling with a round stone in it. Drive it with a real physics simulation. When I click, the box falls, the beam swings up, the sling whips round and slips off the release finger, and the stone flies out of frame. Then a winch pulls the beam back down. Leave a dotted trail, and mark the landing spot on a ruler along the front.\n\nAdd sliders for the counterweight (3 to 6 tonnes) and the release finger (15 to 60°), a slow motion switch, and a live readout of the stone's speed and distance.\n\nFig 2: the same machine being built from the ground up in eight stages, with a slider to move through them.\n\nPlay the throw at real speed. Take every number from the simulation, and check that no part passes through another."},"record-player":{"name":"Record player","prompt":"Use the anatomy skill to explain how a record player works, as one HTML page in light mode.\n\nFig 1: a belt-drive turntable, drawn to scale. When I press Play, the platter spins up, the arm lifts, swings across and lowers onto the record. Add a needle position slider, a 33⅓ or 45 switch, and a sound button that plays a short tune you make in the browser. The tune should speed up and rise in pitch at 45.\n\nFig 2: the needle in the groove, magnified and slowed down 1,000 times. Show how one wall of the groove carries the left channel and the other carries the right, with a dial for each and buttons to hear one side only.\n\nFig 3: the turntable being put together. Every part falls straight down from above and lands with a tiny bounce: base, drive, controls, arm, then the record, which starts to spin. Add a slider for how many seconds the build takes, from 1 to 15.\n\nUse real speeds and sizes, and check that no part passes through another."},"steam-locomotive":{"name":"Steam locomotive","prompt":"Use the anatomy skill to explain how a steam locomotive works, as one HTML page in light mode.\n\nFig 1: a small British 0-6-0 goods engine and its tender, on a length of track that rolls past on a base plate. Cut it open to show the fire, the water and tubes in the boiler, and the inside of a cylinder. Draw the full Walschaerts valve gear and move every rod the way the real one moves. Make steam orange, stronger with pressure, and water blue.\n\nLet me drag left and right to move the reverser, and tap to open or shut the regulator. Puff steam from the chimney four times for every turn of the wheels. Show the direction, speed and pulling force in a live readout, worked out from a model of the steam cycle.\n\nFig 2: the cylinder and slide valve from the same engine, magnified, with steam going in at one end and out at the other.\n\nWrite a short caption for each figure, and check that no part passes through another."},"yacht-and-viking-ship":{"name":"Yacht and Viking ship","prompt":"Use the anatomy skill to show why a Viking ship couldn't sail towards the wind as well as a modern yacht, as one HTML page in light mode.\n\nPut a 12 metre yacht and a 17 metre Viking longship in two glass-sided tanks, side by side and at the same scale, with one row of fans blowing the same wind over both. Make the water look like the skill's ripple tank example. Base the longship on Skuldelev 5, with a striped square sail, shields and a dragon head. Give each ship its own force model, and match the longship's to sea trials of replica ships.\n\nAdd buttons for upwind, both at 45° to the wind, across the wind, downwind and straight into the wind, and a wind slider from 6 to 20 knots. Let me click the water to steer both.\n\nDraw both tracks on one map from the same starting point. Add a table comparing speed, angle to the wind, sideways slip and distance gained upwind.\n\nSay where the numbers come from, and which parts are simplified."},"longbow-and-compound-bow":{"name":"Longbow and compound bow","prompt":"Use the anatomy skill to compare an English longbow with a modern compound bow, as one HTML page in light mode.\n\nPut both bows on test stands at the same scale, with hanging weights that show how hard each string is to hold. When I press a button, draw both bows, hold, and fire. The compound bow's cams should turn and take most of the weight at full draw. Show both arrows flying down a 500 metre field, with a mark where each one lands.\n\nBeside them, draw a graph of the pull as the string comes back. Add a table of the heaviest pull, the weight held at full draw, the energy stored, the share that reaches the arrow, the arrow's speed and the distance.\n\nAdd sliders for pulling the strings by hand, each bow's draw weight and the aim, and a switch to fire the same arrow from both.\n\nUse a real model of stored energy and air drag. Check it against measured shots, and say how close it gets."}};
+const $ = (q) => document.querySelector(q), box = $("#prompt"), text = $("#prompt-text");
+// each figure says how tall it is, so it never scrolls inside the page
+addEventListener("message", (e) => { if (e.data && BUILDS[e.data.hw]) { const f = document.querySelector(`#${e.data.hw} iframe`); if (f && e.source === f.contentWindow) f.style.height = e.data.height + "px"; } });
+
+function open(slug, push) {
+  const b = BUILDS[slug]; if (!b) return;
+  $("#prompt-name").textContent = b.name; text.textContent = b.prompt; text.scrollTop = 0;
+  if (!box.open) box.showModal();
+  if (push) history.replaceState(null, "", `#${slug}/prompt`);
+}
+box.addEventListener("close", () => { const m = location.hash.match(/^#(.+)\/prompt$/); if (m) history.replaceState(null, "", `#${m[1]}`); });
+box.addEventListener("click", (e) => { if (e.target === box || e.target.closest("[data-close]")) box.close(); });
+for (const a of document.querySelectorAll("[data-prompt]")) a.addEventListener("click", (e) => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); open(a.dataset.prompt, true); });
+// a link such as #trebuchet/prompt opens that prompt straight away
+function arrive() { const m = location.hash.match(/^#(.+)\/prompt$/); if (m && BUILDS[m[1]]) { document.getElementById(m[1]).scrollIntoView({ behavior: "instant" }); open(m[1]); } }
+addEventListener("hashchange", arrive); arrive();
+
+for (const b of document.querySelectorAll("[data-copy]")) b.addEventListener("click", async () => {
+  const from = document.getElementById(b.dataset.copy), was = b.textContent;
+  try { await navigator.clipboard.writeText(from.textContent.trim()); b.textContent = "Copied"; }
+  catch { getSelection().selectAllChildren(from); b.textContent = "Selected"; }
+  setTimeout(() => { b.textContent = was; }, 1800);
+});
+
+const links = new Map([...document.querySelectorAll(".top nav a")].map((a) => [a.hash.slice(1), a]));
+const watch = new IntersectionObserver((list) => { for (const e of list) { const a = links.get(e.target.id); if (!e.isIntersecting) { a.removeAttribute("aria-current"); continue; } for (const l of links.values()) l.removeAttribute("aria-current"); a.setAttribute("aria-current", "true"); a.parentElement.scrollTo({ left: a.offsetLeft - a.parentElement.offsetLeft - 40 }); } }, { rootMargin: "-30% 0px -69% 0px" });
+for (const s of document.querySelectorAll(".build")) watch.observe(s);
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+Use the anatomy skill to compare an English longbow with a modern compound bow, as one HTML page in light mode.
+
+Put both bows on test stands at the same scale, with hanging weights that show how hard each string is to hold. When I press a button, draw both bows, hold, and fire. The compound bow's cams should turn and take most of the weight at full draw. Show both arrows flying down a 500 metre field, with a mark where each one lands.
+
+Beside them, draw a graph of the pull as the string comes back. Add a table of the heaviest pull, the weight held at full draw, the energy stored, the share that reaches the arrow, the arrow's speed and the distance.
+
+Add sliders for pulling the strings by hand, each bow's draw weight and the aim, and a switch to fire the same arrow from both.
+
+Use a real model of stored energy and air drag. Check it against measured shots, and say how close it gets.

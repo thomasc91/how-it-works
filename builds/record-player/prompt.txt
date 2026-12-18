@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how a record player works, as one HTML page in light mode.
+
+Fig 1: a belt-drive turntable, drawn to scale. When I press Play, the platter spins up, the arm lifts, swings across and lowers onto the record. Add a needle position slider, a 33⅓ or 45 switch, and a sound button that plays a short tune you make in the browser. The tune should speed up and rise in pitch at 45.
+
+Fig 2: the needle in the groove, magnified and slowed down 1,000 times. Show how one wall of the groove carries the left channel and the other carries the right, with a dial for each and buttons to hear one side only.
+
+Fig 3: the turntable being put together. Every part falls straight down from above and lands with a tiny bounce: base, drive, controls, arm, then the record, which starts to spin. Add a slider for how many seconds the build takes, from 1 to 15.
+
+Use real speeds and sizes, and check that no part passes through another.
