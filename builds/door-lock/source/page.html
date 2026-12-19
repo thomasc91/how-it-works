@@ -1,0 +1,25 @@
+<header class="lk-head">
+<h1>How a door lock works</h1>
+<p>The cuts on a key lift five sprung pins to exactly the right height, and only then can the lock turn.</p>
+</header>
+<!--fig1-->
+<section class="lk-panel" aria-label="Controls">
+<div class="lk-slider"><label for="lk-push">Push the key in <output id="lk-push-out" for="lk-push">out</output></label><input id="lk-push" type="range" min="0" max="100" step="1" value="0"></div>
+<fieldset class="lk-pick"><legend>Key</legend><label><input type="radio" name="lk-key" value="right" checked><span>Right key</span></label><label><input type="radio" name="lk-key" value="wrong"><span>Wrong key</span></label></fieldset>
+<div class="lk-go"><button id="lk-turn" type="button">Turn the key</button></div>
+<p class="lk-say" data-say></p>
+<ul class="lk-keys"><li><i data-c="brass"></i>Key pin, sits on the key</li><li><i data-c="steel"></i>Driver pin, pushed down by a spring</li><li><i data-c="dark"></i>A pin in the way</li></ul>
+</section>
+<section class="lk-part">
+<h2>Why every cut has to match</h2>
+<p class="lk-lead">Here is one pin stack on three different keys.</p>
+<!--fig2-->
+<div class="lk-panel"><div class="lk-go"><button id="ls-try" type="button">Try all three</button></div><p class="lk-note">On the left the cut is too deep, so the driver pin drops into the plug. On the right it is too shallow, so the key pin sticks up into the shell. In the middle the join between the two pins sits level with the top of the plug, and nothing holds it.</p></div>
+</section>
+<section class="lk-text">
+<h2>What to try</h2>
+<p>Push the key in slowly and watch each pin climb the slopes and drop into the cuts. A pin turns black whenever it crosses the line between the plug, which turns, and the shell around it, which doesn't. Turn the key when no black is left and the plug swings a crank that pulls the bolt out of the strike plate.</p>
+<p>Then swap in the wrong key. Three of its five cuts are right, but pins 2 and 4, counting from the front, stay black and the plug only rattles.</p>
+<p class="lk-fine">Sizes are typical of a small cylinder lock: a 13 mm plug, 3 mm pins set 4.2 mm apart, cut depths in 0.6 mm steps and a bolt that moves 12 mm. The front half of the lock is cut away. In a real one the rest of the plug is there to hold the driver pins up while it turns, and the sides of the keyway are shaped so only one style of key fits.</p>
+</section>
+<span class="lk-sr" role="status" aria-live="polite" data-status></span>

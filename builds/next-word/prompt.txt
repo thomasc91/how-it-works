@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how AI picks its next word, as one HTML page in light mode.
+
+Fig 1: a machine that writes a sentence one word at a time. Word tiles stand on a rail at the front. Behind them is a tall wheel of chance, with a slice for each word that could come next. Likelier words get bigger slices.
+
+For each word, do four steps. A magnifying lens runs over every word so far. A row of rods rises to show each candidate's score. The wheel spins, its pegs flicking a springy pointer, and the winning slice turns black. Then the winning tile slides out of a tower onto the rail.
+
+Put a temperature knob on the tower, with a slider from 0 to 2 that reshapes the slices. Add a Next word button, two sentence starts to choose from, and a table of scores and chances with a button that spins 100 times.
+
+Write the words and scores by hand and say so on the page. Turn scores into chances with softmax, as real models do, and let the wheel's resting place be truly random.

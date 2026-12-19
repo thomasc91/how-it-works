@@ -1,0 +1,9 @@
+Use the anatomy skill to explain how an escalator works, as one HTML page in light mode.
+
+Fig 1: a short escalator with its side panels off, so I can see the whole loop. The steps climb, lie flat at each landing, turn over round a toothed wheel and travel back underneath upside down. Include the step chain, both tracks, the motor, gearbox and drive chain, the moving handrail and its rollers, and wooden riders who step on and off. Give the treads yellow edges.
+
+Add an up, stop and down switch, a riders slider, and a switch that puts the side panels on and takes them off. Show the speed, people per hour, riders on board and motor power. With a full load going down, the motor should hold the riders back.
+
+Fig 2: a close-up of the two tracks where the steps start to rise, moving in time with Fig 1. Show how the gap between them makes a step rise or lie flat.
+
+Use real sizes and speeds, work out each step from its two wheels on their tracks, and check that no part passes through another.

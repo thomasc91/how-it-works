@@ -1,0 +1,15 @@
+{
+  "name": "How AI picks its next word",
+  "line": "A chatbot scores the words that could come next, turns the scores into chances and draws one.",
+  "play": "Press Next word, then turn the temperature up to 2 and watch the odd words start winning.",
+  "date": "2026-12-19",
+  "hide": [
+    ".nw-head",
+    ".nw-steps",
+    ".nw-text"
+  ],
+  "height": [
+    1111,
+    936
+  ]
+}

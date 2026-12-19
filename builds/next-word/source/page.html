@@ -1,0 +1,28 @@
+<header class="nw-head">
+<h1>How AI picks its next word</h1>
+<p>A chatbot writes one word at a time, and it picks each one by chance from the words most likely to come next.</p>
+</header>
+<!--fig-->
+<p class="nw-said" aria-hidden="true"><span id="nw-said"></span><b id="nw-new"></b></p>
+<section class="nw-panel" aria-label="Controls">
+<button id="nw-next" type="button">Next word</button>
+<div class="nw-slider"><label for="nw-temp">Temperature <output id="nw-temp-out" for="nw-temp">0.7</output></label><input id="nw-temp" type="range" min="0" max="2" step="0.1" value="0.7"><p id="nw-mood"></p></div>
+<fieldset class="nw-pick"><legend>Start with</legend><label><input type="radio" name="nw-start" value="cat" checked><span>The cat</span></label><label><input type="radio" name="nw-start" value="email"><span>An email</span></label></fieldset>
+</section>
+<section class="nw-odds" aria-label="Words that could come next">
+<div class="nw-odds-head"><h2>What could come next</h2><button id="nw-hundred" type="button">Spin 100 times</button></div>
+<table><thead><tr><th scope="col">Word</th><th scope="col">Score</th><th scope="col" class="w">Chance</th><th scope="col">In 100 spins</th></tr></thead><tbody id="nw-rows"></tbody></table>
+</section>
+<ol class="nw-steps">
+<li data-step="read"><b>1 Read</b><span>It goes back over every word so far. It does this again for each new word.</span></li>
+<li data-step="score"><b>2 Score</b><span>It gives every word it knows a score for how well it would fit next.</span></li>
+<li data-step="spin"><b>3 Pick</b><span>The scores become chances, and one word is drawn. Likelier words have bigger slices.</span></li>
+<li data-step="write"><b>4 Write</b><span>The winner joins the sentence, and the whole thing starts again.</span></li>
+</ol>
+<section class="nw-text">
+<h2>What to try</h2>
+<p>Turn the temperature down to 0 and the top word takes the whole wheel, so you get the same sentence every time. Turn it up to 2 and the slices even out, so the odd choices start winning.</p>
+<p>Press Next word until the sentence ends, then start again. The same beginning can end differently, which is why a chatbot can give you two answers to one question.</p>
+<p class="nw-fine">The words and scores here were written by hand as an example, and no AI model is running on this page. The sums that turn scores into chances are the ones real models use. A real model often scores more than 100,000 words and pieces of words at every step, and many chatbots also rule out the least likely ones before they draw.</p>
+</section>
+<span class="nw-sr" role="status" aria-live="polite" data-status></span>

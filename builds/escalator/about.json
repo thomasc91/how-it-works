@@ -1,0 +1,16 @@
+{
+  "name": "Escalator",
+  "line": "The steps are one long loop that folds flat, turns over at each end and travels back underneath upside down.",
+  "play": "Take the side panels off, then fill the steps with riders and send them down to see the motor hold them back.",
+  "date": "2026-12-19",
+  "hide": [
+    ".pg-head",
+    ".pg-lead",
+    ".pg-after",
+    ".pg-text"
+  ],
+  "height": [
+    1601,
+    1149
+  ]
+}

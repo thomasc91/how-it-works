@@ -1,0 +1,7 @@
+Use the anatomy skill to explain how a door lock works, as one HTML page in light mode.
+
+Fig 1: a pin tumbler lock cut open along its length, with five pin stacks, each a brass key pin, a steel driver pin and a spring. As the key slides in, its cuts push each pin up and down. When every join between the pins sits level with the top of the plug, the plug can turn, and a crank on its back pulls a bolt out of a strike plate. Any pin in the way turns black. Let me drag the key or use a slider, turn it with a button, and swap to a wrong key that gets three pins right and jams. Show how many pins are lined up and whether it's locked. Run through it by itself until I touch it.
+
+Fig 2: the same slice of lock three times, with a key cut too deep, just right and too shallow. One button tries to turn all three.
+
+Use real sizes, work out the pin heights from the shape of the key, and check at every angle that no part passes through another.

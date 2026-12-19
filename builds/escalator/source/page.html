@@ -1,0 +1,31 @@
+<header class="pg-head">
+<h1>How an escalator works</h1>
+<p>An escalator is a loop of steps that fold flat, turn over at each end and travel back underneath you.</p>
+</header>
+<!--fig1-->
+<section class="pg-panel" aria-label="Controls">
+<fieldset class="pg-pick"><legend>Direction</legend><label><input type="radio" name="es-dir" value="1" checked><span>Up</span></label><label><input type="radio" name="es-dir" value="0"><span>Stop</span></label><label><input type="radio" name="es-dir" value="-1"><span>Down</span></label></fieldset>
+<div class="pg-slider"><label for="es-riders">Riders <output id="es-riders-out" for="es-riders">3 in every 8 steps</output></label><input id="es-riders" type="range" min="0" max="8" step="1" value="3"></div>
+<label class="pg-check"><input id="es-panel" type="checkbox" role="switch"><span class="pg-switch" aria-hidden="true"></span>Side panels</label>
+</section>
+<dl class="pg-numbers">
+<div><dt>Speed</dt><dd id="es-speed"></dd></div>
+<div><dt>People per hour</dt><dd id="es-hour"></dd></div>
+<div><dt>Riding now</dt><dd id="es-board"></dd></div>
+<div><dt>Motor power</dt><dd id="es-power"></dd></div>
+</dl>
+<p class="pg-says" id="es-says"></p>
+<section class="pg-part">
+<h2>Why the steps fold flat</h2>
+<p class="pg-lead">Every step has two pairs of wheels, and each pair runs on its own track. The black wheels are joined to the chain that pulls the steps. The white wheels just follow.</p>
+<!--fig2-->
+<p class="pg-after">Where the two tracks are far apart, the steps lie level with each other. Where the tracks come together, each step rises above the one behind it. The distance between a step's two wheels never changes, so the tread stays level the whole way.</p>
+</section>
+<section class="pg-text">
+<h2>What to try</h2>
+<p>Put the side panels on to see the escalator you know, then take them off.</p>
+<p>Follow one yellow-edged step over the top. Its white wheels turn back on a tighter curve than its black ones, and that flips the step over.</p>
+<p>Fill every step with riders and send it down. Their weight pushes the steps along, and the motor has to hold them back.</p>
+<p class="pg-fine">The steps, tracks, chain and wheels are drawn to scale from one set of sizes: 40 cm treads, a 60 cm wide step, a 30 degree slope and 0.5 m/s, which is a common speed. This one climbs only 1.3 m so that it fits, and most climb at least twice that. The motor power is worked out from 75 kg riders, 22 kg of step and chain for each step, and simple friction. The chain and tracks on the far side are left out, and the cog teeth and bolts are simplified.</p>
+</section>
+<span class="pg-sr" role="status" aria-live="polite" data-status></span>
